@@ -1,5 +1,6 @@
 Best practice
 * Använda SASS
+* Använda Alt-text till bilder
 * Bibliotek ev. moment för tid
 * Inga ramverk
 * camelCase med liten förstabokstav i JS
