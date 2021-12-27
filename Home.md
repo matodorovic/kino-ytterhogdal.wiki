@@ -13,7 +13,7 @@ Best practice
 * Desktop first
 * Lägga in kommentar i CSS om författare m.m. (bild 9 i pres)
 * Ingen styling i HTML eller JS
-* Shorthand CSS (ex. margin, padding, border)
+* Användning av Shorthand properties CSS (ex. margin, padding, border)
 * Använd === och !== istället för == och !=
 * Placera JS scr tag längst ner i body
 * Deklarera Arrays och objekt med const
