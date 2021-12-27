@@ -7,7 +7,7 @@ Best practice
 * Citattecken dubbel " " istället för ' ' 
 * Måsvingar med radbrytning för kod i JS
 * Modulär struktur på kod och bundling
-* Korta kommentarer om det känns nödvändigt // kommentar  <!-- kommentar -->  /* kommentar */
+* Korta kommentarer om det känns nödvändigt ex. // kommentar /* kommentar */
 * Inget användande av extensions för formatering kod i VSC
 * Desktop first
 * Lägga in kommentar i CSS om författare m.m. (bild 9 i pres)
