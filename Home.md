@@ -14,5 +14,11 @@ Best practice
 * Ingen styling i HTML eller JS utan slå på och av klasser i JS
 * Ska vi använda “normalize” eller “CSS reset”
 * Shorthand CSS (ex. margin, padding, border)
+* Använd === och !== istället för == och !=
+* Placera JS-filer längst ner i body
+* Deklarera Arrays och objekt med const
+* Undvika att använda Globala Variabler
+* Använda ‘use strict’
+* Funktioner och metoder ska bara göra en sak
 
 Godkännande av PBI görs genom att ansvarig för PBI taggar 2 personer som går igenom kod, testar och sätter som approved Vid daily scrum så mergar Scrummaster godkända PBI:s 
